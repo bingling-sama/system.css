@@ -72,6 +72,34 @@ Here's some starter code to help you get started:
 
     npm i @sakun/system.css
 
+## Themes
+
+The library defaults to light mode. Select the dark theme on the document root:
+
+```html
+<html lang="en" data-theme="dark">
+```
+
+Set `data-theme="light"` or remove the attribute to restore the light theme.
+Theme selection is document-wide. System.css does not read system preferences,
+store a preference, or install JavaScript listeners; the consuming application
+owns automatic switching and any manual preference controls.
+
+Both themes cover text, windows, dialogs, menus, form controls, button borders
+and scrollbar icons. Pixel-art SVGs are recolored at build time from the same
+source assets; images in application content are unaffected. The theme also
+sets `color-scheme` so native controls use the matching browser palette.
+
+The existing `--primary` (surface), `--secondary` (foreground), `--tertiary`
+(muted foreground) and `--disabled` tokens remain available. Desktop texture
+uses separate `--desktop-background` and `--desktop-pattern` tokens. Override
+tokens after the library stylesheet, matching the theme selector when needed.
+The SVG palette in `style.css` must be updated alongside the theme colors when
+customizing pixel-art icons, because SVG image documents cannot inherit page
+CSS variables.
+
+The documentation includes Light theme and Dark theme preview buttons.
+
 ## Developing
 
 This fork is maintained as the `packages/system` Git submodule of Booling. Keep its upstream MIT license and credits when modifying or redistributing it.

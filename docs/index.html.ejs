@@ -27,6 +27,7 @@
           <div class="window-pane">
             <ul class="menu-items">
               <li><a href="#intro">Intro</a></li>
+              <li><a href="#themes">Themes</a></li>
               <li>Components
                   <ul>
                     <li><a href="#buttons">Buttons</a></li>
@@ -64,6 +65,15 @@
             <p>System.css is a CSS library for building interfaces that resemble Apple's System OS which ran from 1984-1991. Design-wise, not much really changed from System 1 to System 6; however this library is based on System 6 as it was the final monochrome version of MacOS.</p>
 
             <p>Fortunately, this library does not use any JavaScript and is compatible with any front-end framework of your choice. Most styles can also be overwritten to allow for deeper customization.</p>
+
+            <h2 class="subheading" id="themes">Themes</h2>
+            <p>System.css defaults to light mode. Set <code>data-theme="dark"</code> on the <code>html</code> element to enable dark mode, or <code>data-theme="light"</code> to return to light mode. The library never follows system preferences automatically; your application controls theme selection.</p>
+            <pre><code>&lt;html lang="en" data-theme="dark"&gt;</code></pre>
+            <p>Preview both themes, including form controls, menus and pixel-art icons:</p>
+            <div class="field-row">
+              <button class="btn" type="button" onclick="document.documentElement.dataset.theme = 'light'">Light theme</button>
+              <button class="btn" type="button" onclick="document.documentElement.dataset.theme = 'dark'">Dark theme</button>
+            </div>
 
             <h2 class="subheading">Components</h2>
 

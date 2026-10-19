@@ -33,7 +33,7 @@
   --checkmark-top: 2px;
   --checkmark-left: 2px;
 
-  /* ---- ⚫️ Colors ⚪️ ---- */
+  /* Colors */
   /* Base Tokens */
   --sys-color-white: #FFFFFF;
   --sys-color-black: #000000;
@@ -47,6 +47,191 @@
 
   /* Component Tokens */
   --disabled: var(--sys-color-darkgrey);
+  --desktop-background: var(--primary);
+  --desktop-pattern: var(--secondary);
+  --button-highlight: var(--primary);
+  --surface: var(--primary);
+
+  color-scheme: light;
+  color: var(--secondary);
+  background-color: var(--desktop-background);
+
+  /* SVG images have their own document and cannot inherit page variables. */
+  --icon-button: svg-load("./icon/button.svg");
+  --icon-button-default: svg-load("./icon/button-default.svg");
+  --icon-scrollbar-up: svg-load("./icon/scrollbar-up.svg");
+  --icon-scrollbar-up-active: svg-load("./icon/scrollbar-up-active.svg");
+  --icon-scrollbar-down: svg-load("./icon/scrollbar-down.svg");
+  --icon-scrollbar-down-active: svg-load("./icon/scrollbar-down-active.svg");
+  --icon-scrollbar-left: svg-load("./icon/scrollbar-left.svg");
+  --icon-scrollbar-left-active: svg-load("./icon/scrollbar-left-active.svg");
+  --icon-scrollbar-right: svg-load("./icon/scrollbar-right.svg");
+  --icon-scrollbar-right-active: svg-load("./icon/scrollbar-right-active.svg");
+  --icon-radio-border: svg-load("./icon/radio-border.svg");
+  --icon-radio-border-focused: svg-load("./icon/radio-border-focused.svg");
+  --icon-radio-dot: svg-load("./icon/radio-dot.svg");
+  --icon-checkmark: svg-load("./icon/checkmark.svg");
+  --icon-select-button: svg-load("./icon/select-button.svg");
+  --icon-apple: svg-load("./icon/apple.svg");
+  --icon-checkmark-disabled: svg-load("./icon/checkmark.svg", fill=#B6B7B8);
+}
+
+/* Match the dark palette below without duplicating the SVG source files. */
+@svg-load dark-button url("./icon/button.svg") {
+  fill: #e6e6e6;
+  [fill="black"] { fill: #e6e6e6; }
+  [fill="white"] { fill: #1c1c1c; }
+  [stroke="black"] { stroke: #e6e6e6; }
+  [stroke="white"] { stroke: #1c1c1c; }
+}
+
+@svg-load dark-button-default url("./icon/button-default.svg") {
+  fill: #e6e6e6;
+  [fill="black"] { fill: #e6e6e6; }
+  [fill="white"] { fill: #1c1c1c; }
+  [stroke="black"] { stroke: #e6e6e6; }
+  [stroke="white"] { stroke: #1c1c1c; }
+}
+
+@svg-load dark-scrollbar-up url("./icon/scrollbar-up.svg") {
+  fill: #e6e6e6;
+  [fill="black"] { fill: #e6e6e6; }
+  [fill="white"] { fill: #1c1c1c; }
+  [stroke="black"] { stroke: #e6e6e6; }
+  [stroke="white"] { stroke: #1c1c1c; }
+}
+
+@svg-load dark-scrollbar-up-active url("./icon/scrollbar-up-active.svg") {
+  fill: #e6e6e6;
+  [fill="black"] { fill: #e6e6e6; }
+  [fill="white"] { fill: #1c1c1c; }
+  [stroke="black"] { stroke: #e6e6e6; }
+  [stroke="white"] { stroke: #1c1c1c; }
+}
+
+@svg-load dark-scrollbar-down url("./icon/scrollbar-down.svg") {
+  fill: #e6e6e6;
+  [fill="black"] { fill: #e6e6e6; }
+  [fill="white"] { fill: #1c1c1c; }
+  [stroke="black"] { stroke: #e6e6e6; }
+  [stroke="white"] { stroke: #1c1c1c; }
+}
+
+@svg-load dark-scrollbar-down-active url("./icon/scrollbar-down-active.svg") {
+  fill: #e6e6e6;
+  [fill="black"] { fill: #e6e6e6; }
+  [fill="white"] { fill: #1c1c1c; }
+  [stroke="black"] { stroke: #e6e6e6; }
+  [stroke="white"] { stroke: #1c1c1c; }
+}
+
+@svg-load dark-scrollbar-left url("./icon/scrollbar-left.svg") {
+  fill: #e6e6e6;
+  [fill="black"] { fill: #e6e6e6; }
+  [fill="white"] { fill: #1c1c1c; }
+  [stroke="black"] { stroke: #e6e6e6; }
+  [stroke="white"] { stroke: #1c1c1c; }
+}
+
+@svg-load dark-scrollbar-left-active url("./icon/scrollbar-left-active.svg") {
+  fill: #e6e6e6;
+  [fill="black"] { fill: #e6e6e6; }
+  [fill="white"] { fill: #1c1c1c; }
+  [stroke="black"] { stroke: #e6e6e6; }
+  [stroke="white"] { stroke: #1c1c1c; }
+}
+
+@svg-load dark-scrollbar-right url("./icon/scrollbar-right.svg") {
+  fill: #e6e6e6;
+  [fill="black"] { fill: #e6e6e6; }
+  [fill="white"] { fill: #1c1c1c; }
+  [stroke="black"] { stroke: #e6e6e6; }
+  [stroke="white"] { stroke: #1c1c1c; }
+}
+
+@svg-load dark-scrollbar-right-active url("./icon/scrollbar-right-active.svg") {
+  fill: #e6e6e6;
+  [fill="black"] { fill: #e6e6e6; }
+  [fill="white"] { fill: #1c1c1c; }
+  [stroke="black"] { stroke: #e6e6e6; }
+  [stroke="white"] { stroke: #1c1c1c; }
+}
+
+@svg-load dark-radio-border url("./icon/radio-border.svg") {
+  fill: #e6e6e6;
+  [fill="black"] { fill: #e6e6e6; }
+  [fill="white"] { fill: #1c1c1c; }
+  [stroke="black"] { stroke: #e6e6e6; }
+  [stroke="white"] { stroke: #1c1c1c; }
+}
+
+@svg-load dark-radio-border-focused url("./icon/radio-border-focused.svg") {
+  fill: #e6e6e6;
+  [fill="black"] { fill: #e6e6e6; }
+  [fill="white"] { fill: #1c1c1c; }
+  [stroke="black"] { stroke: #e6e6e6; }
+  [stroke="white"] { stroke: #1c1c1c; }
+}
+
+@svg-load dark-radio-dot url("./icon/radio-dot.svg") {
+  fill: #e6e6e6;
+  [fill="black"] { fill: #e6e6e6; }
+  [fill="white"] { fill: #1c1c1c; }
+  [stroke="black"] { stroke: #e6e6e6; }
+  [stroke="white"] { stroke: #1c1c1c; }
+}
+
+@svg-load dark-checkmark url("./icon/checkmark.svg") {
+  fill: #e6e6e6;
+  [fill="black"] { fill: #e6e6e6; }
+  [fill="white"] { fill: #1c1c1c; }
+  [stroke="black"] { stroke: #e6e6e6; }
+  [stroke="white"] { stroke: #1c1c1c; }
+}
+
+@svg-load dark-select-button url("./icon/select-button.svg") {
+  fill: #e6e6e6;
+  [fill="black"] { fill: #e6e6e6; }
+  [fill="white"] { fill: #1c1c1c; }
+  [stroke="black"] { stroke: #e6e6e6; }
+  [stroke="white"] { stroke: #1c1c1c; }
+}
+
+@svg-load dark-apple url("./icon/apple.svg") {
+  fill: #e6e6e6;
+  [fill="black"] { fill: #e6e6e6; }
+  [fill="white"] { fill: #1c1c1c; }
+  [stroke="black"] { stroke: #e6e6e6; }
+  [stroke="white"] { stroke: #1c1c1c; }
+}
+
+
+/* Explicit theme selection only; the consuming application owns its policy. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --primary: #1c1c1c;
+  --secondary: #e6e6e6;
+  --tertiary: #aaaaaa;
+  --disabled: #858585;
+  --desktop-background: #121212;
+  --desktop-pattern: #383838;
+  --icon-button: svg-inline(dark-button);
+  --icon-button-default: svg-inline(dark-button-default);
+  --icon-scrollbar-up: svg-inline(dark-scrollbar-up);
+  --icon-scrollbar-up-active: svg-inline(dark-scrollbar-up-active);
+  --icon-scrollbar-down: svg-inline(dark-scrollbar-down);
+  --icon-scrollbar-down-active: svg-inline(dark-scrollbar-down-active);
+  --icon-scrollbar-left: svg-inline(dark-scrollbar-left);
+  --icon-scrollbar-left-active: svg-inline(dark-scrollbar-left-active);
+  --icon-scrollbar-right: svg-inline(dark-scrollbar-right);
+  --icon-scrollbar-right-active: svg-inline(dark-scrollbar-right-active);
+  --icon-radio-border: svg-inline(dark-radio-border);
+  --icon-radio-border-focused: svg-inline(dark-radio-border-focused);
+  --icon-radio-dot: svg-inline(dark-radio-dot);
+  --icon-checkmark: svg-inline(dark-checkmark);
+  --icon-select-button: svg-inline(dark-select-button);
+  --icon-apple: svg-inline(dark-apple);
+  --icon-checkmark-disabled: svg-load("./icon/checkmark.svg", fill=#858585);
 }
 
 @font-face {
@@ -107,45 +292,45 @@
 ::-webkit-scrollbar-button:vertical:start {
   background-repeat: no-repeat;
   height: 23.38px;
-  background-image: svg-load("./icon/scrollbar-up.svg");
+  background-image: var(--icon-scrollbar-up);
 }
 ::-webkit-scrollbar-button:vertical:start:active {
   background-repeat: no-repeat;
   height: 23.38px;
-  background-image: svg-load("./icon/scrollbar-up-active.svg");
+  background-image: var(--icon-scrollbar-up-active);
 }
 ::-webkit-scrollbar-button:vertical:end {
   height: 23.38px;
-  background-image: svg-load("./icon/scrollbar-down.svg");
+  background-image: var(--icon-scrollbar-down);
 }
 ::-webkit-scrollbar-button:vertical:end:active {
   background-repeat: no-repeat;
   height: 23.38px;
-  background-image: svg-load("./icon/scrollbar-down-active.svg");
+  background-image: var(--icon-scrollbar-down-active);
 }
 
 ::-webkit-scrollbar-button:horizontal:start {
   background-repeat: no-repeat;
   height: 23.38px;
-  background-image: svg-load("./icon/scrollbar-left.svg");
+  background-image: var(--icon-scrollbar-left);
 }
 ::-webkit-scrollbar-button:horizontal:start:active {
   background-repeat: no-repeat;
   height: 23.38px;
-  background-image: svg-load("./icon/scrollbar-left-active.svg");
+  background-image: var(--icon-scrollbar-left-active);
 }
 ::-webkit-scrollbar-button:horizontal:end {
   height: 23.38px;
-  background-image: svg-load("./icon/scrollbar-right.svg");
+  background-image: var(--icon-scrollbar-right);
 }
 ::-webkit-scrollbar-button:horizontal:end:active {
   background-repeat: no-repeat;
   height: 23.38px;
-  background-image: svg-load("./icon/scrollbar-right-active.svg");
+  background-image: var(--icon-scrollbar-right-active);
 }
 
 body {
-  background: linear-gradient(90deg, var(--primary) 21px, transparent 1%) center, linear-gradient(var(--primary) 21px, transparent 1%) center, var(--secondary);
+  background: linear-gradient(90deg, var(--desktop-background) 21px, transparent 1%) center, linear-gradient(var(--desktop-background) 21px, transparent 1%) center, var(--desktop-pattern);
   background-size: 22px 22px;
   background-attachment: fixed;
 }
@@ -390,7 +575,7 @@ h2 {
   background: var(--primary);
   border-style: solid;
   border-width: 5.5px;
-  border-image: url("./icon/button.svg") 30 stretch;
+  border-image: var(--icon-button) 30 stretch;
   color: var(--secondary);
   text-align: center;
   text-decoration: none;
@@ -399,21 +584,22 @@ h2 {
   cursor: pointer;
 }
 
-.btn:active {
+.btn:not(:disabled):active,
+.btn-default:not(:disabled):active {
   background: var(--secondary);
   border-radius:6px;
   color: var(--primary);
   font-family: Chicago_12;
 }
 
-.btn:disabled {
+.btn:disabled, .btn-default:disabled {
   min-height: 20px;
   min-width: 59px;
   text-align:center;
   background: var(--primary);
   border-style: solid;
   border-width: 5.5px;
-  border-image: url("./icon/button.svg") 30 stretch;
+  border-image: var(--icon-button) 30 stretch;
   color: var(--disabled);
   text-align: center;
   text-decoration: none;
@@ -422,7 +608,7 @@ h2 {
 }
 
 .btn-default {
-  border-image: url("./icon/button-default.svg") 60 stretch;
+  border-image: var(--icon-button-default) 60 stretch;
   border-width: 0.5em;
 }
 
@@ -431,6 +617,11 @@ h2 {
 }
 
 /* text input */
+input, textarea, select {
+  color: var(--secondary);
+  background-color: var(--primary);
+}
+
 input  {
   border: 1.5px solid var(--secondary);
   font-family: Chicago_12;
@@ -461,7 +652,7 @@ textarea:focus {
 }
 
 input[type="radio"] + label::before {
-  border-image: svg-load("./icon/radio-border.svg");
+  border-image: var(--icon-radio-border);
   width: 20px;
   height: 20px;
 }
@@ -504,12 +695,12 @@ input[type="radio"] + label::before {
   width: var(--radio-width);
   height: var(--radio-width);
   margin-right: var(--radio-label-spacing);
-  background: svg-load("./icon/radio-border.svg");
+  background: var(--icon-radio-border);
 }
 
 input[type="radio"]:focus-visible + label::before,
 input[type="radio"]:hover + label::before {
-  background-image: svg-load("./icon/radio-border-focused.svg");
+  background-image: var(--icon-radio-border-focused);
 }
 
 input[type="radio"]:checked + label::after {
@@ -520,7 +711,7 @@ input[type="radio"]:checked + label::after {
   top: var(--radio-dot-top);
   left: var(--radio-dot-left);
   position: absolute;
-  background: svg-load("./icon/radio-dot.svg");
+  background: var(--icon-radio-dot);
 }
 
 input[type="checkbox"] + label {
@@ -555,7 +746,7 @@ input[type="checkbox"]:checked + label::after {
   left: calc(
     -1 * (var(--checkbox-total-width-precalc)) + var(--checkmark-left)
   );
-  background: svg-load("./icon/checkmark.svg");
+  background: var(--icon-checkmark);
   background-repeat: no-repeat;
 }
 
@@ -565,7 +756,7 @@ input[type="checkbox"][disabled] + label::before {
 }
 
 input[type="checkbox"][disabled]:checked + label::after {
-  background: svg-load("./icon/checkmark.svg", fill=#B6B7B8);
+  background: var(--icon-checkmark-disabled);
 }
 
 .field-row {
@@ -584,7 +775,7 @@ input[type="checkbox"][disabled]:checked + label::after {
 }
 
 .apple {
-  background: svg-load("./icon/apple.svg");
+  background: var(--icon-apple);
   height: 22px;
   width: 18px;
   background-repeat: no-repeat;
@@ -606,7 +797,7 @@ select {
   width: 10rem;
   font-family: Chicago_12;
   font-size: 18px;
-  background-image: svg-load("./icon/select-button.svg");
+  background-image: var(--icon-select-button);
   background-position: top 2px right 2px;
   background-repeat: no-repeat;
   appearance: none;
@@ -650,7 +841,7 @@ ul[role="menu"] {
   position: relative;
   min-width: 200px;
   background: var(--primary);
-  color: initial;
+  color: var(--secondary);
   border: 1px solid;
   box-shadow: var(--box-shadow);
 }
