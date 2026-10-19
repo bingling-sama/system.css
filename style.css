@@ -565,7 +565,7 @@ input[type="checkbox"][disabled] + label::before {
 }
 
 input[type="checkbox"][disabled]:checked + label::after {
-  background: svg-load("./icon/checkmark-disabled.svg");
+  background: svg-load("./icon/checkmark.svg", fill=#B6B7B8);
 }
 
 .field-row {
