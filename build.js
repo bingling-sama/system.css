@@ -8,7 +8,7 @@ import hljs from 'highlight.js/lib/core'
 import xml from 'highlight.js/lib/languages/xml'
 import { transform } from 'lightningcss'
 import postcss from 'postcss'
-import inlineSvg from 'postcss-inline-svg'
+import inlineSvg from './inline-svg.js'
 
 const root = fileURLToPath(new URL('.', import.meta.url))
 const { homepage, version } = JSON.parse(
